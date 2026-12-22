@@ -1,0 +1,11 @@
+Site,Site Label,Region,Market,District,Tier
+001,Store 001,North,East,DM-North,C
+002,Store 002,North,East,DM-North,C
+003,Store 003,North,East,DM-North,A
+004,Store 004,North,East,DM-Central,B
+005,Store 005,North,East,DM-Central,C
+006,Store 006,North,East,DM-Central,C
+007,Store 007,South,West,DM-South,A
+008,Store 008,South,West,DM-South,B
+009,Store 009,South,West,DM-South,C
+010,Store 010,South,West,DM-West,A

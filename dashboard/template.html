@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessory Stock Balancing — Command Center</title>
+<style>
+/* ============================================================================
+   ACCESSORY STOCK BALANCING COMMAND CENTER
+   Single-file dashboard. Embedded CSS + JS. Data injected at build time.
+   No external dependencies (offline / CSP-safe).
+   ============================================================================ */
+:root{
+  --bg:#eef1f5; --surface:#ffffff; --surface-2:#f7f9fb; --line:#e3e7ec;
+  --ink:#1d2330; --ink-2:#475067; --muted:#8a93a3; --muted-2:#aab2bf;
+  --accent:#2f6f8f; --accent-d:#1f5570; --accent-bg:#e8f1f5;
+  --crit:#d64545; --crit-bg:#fbe9e9;
+  --short:#e3702d; --short-bg:#fceede;
+  --over:#d9a429; --over-bg:#fbf2da;
+  --dead:#64748b; --dead-bg:#eef1f4;
+  --bal:#479e5b; --bal-bg:#e8f5ea;
+  --xfer:#2f76c4; --xfer-bg:#e7f0fb;
+  --shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.05);
+  --shadow-lg:0 10px 40px rgba(20,30,50,.16);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:"SFMono-Regular",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-weight:700;letter-spacing:-.01em}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+.nowrap{white-space:nowrap}
+button{font-family:var(--font);cursor:pointer}
+::-webkit-scrollbar{height:10px;width:10px}
+::-webkit-scrollbar-thumb{background:#c9d0d9;border-radius:6px}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ---------- App header ---------- */
+.app-header{position:sticky;top:0;z-index:60;background:linear-gradient(180deg,#ffffff,#fbfcfd);
+  border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(20,30,50,.03)}
+.app-header__main{display:flex;align-items:center;gap:16px;padding:11px 22px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand__txt{display:flex;flex-direction:column;line-height:1.15}
+.brand__t{font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+.brand__s{font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--accent-d)}
+.hdr-spacer{flex:1}
+.hdr-meta{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:11px;color:var(--muted);text-align:right}
+.hdr-meta b{color:var(--ink-2);font-weight:700}
+.hdr-guard{display:flex;align-items:center;gap:6px;background:var(--accent-bg);color:var(--accent-d);
+  border:1px solid #c3dae5;border-radius:999px;padding:4px 11px;font-size:11px;font-weight:700;white-space:nowrap}
+.hdr-guard .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(47,111,143,.18)}
+
+/* ---------- Role / scope strip ---------- */
+.scope-strip{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:9px 22px;background:var(--surface-2);border-top:1px solid var(--line)}
+.role-tabs{display:inline-flex;background:#e7ebf0;border-radius:9px;padding:3px}
+.role-tabs button{border:none;background:transparent;color:var(--ink-2);font-size:12px;font-weight:700;
+  padding:6px 13px;border-radius:7px;letter-spacing:.01em}
+.role-tabs button.on{background:var(--surface);color:var(--accent-d);box-shadow:var(--shadow)}
+.scope-field{display:flex;align-items:center;gap:7px}
+.scope-field label{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+select,input[type=search]{font-family:var(--font);font-size:12.5px;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:7px;padding:6px 9px;outline:none;max-width:230px}
+select:focus,input[type=search]:focus{border-color:var(--accent)}
+.scope-view{font-size:11.5px;color:var(--muted);margin-left:auto;display:flex;align-items:center;gap:8px}
+.scope-view b{color:var(--ink-2)}
+
+/* ---------- Filter bar ---------- */
+.filterbar{position:sticky;top:0;z-index:55;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:8px 22px;background:var(--surface);border-bottom:1px solid var(--line)}
+.fb-group{display:flex;align-items:center;gap:6px}
+.fb-group label{font-size:10.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.fb-reset{margin-left:auto;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);
+  font-size:11.5px;font-weight:600;border-radius:7px;padding:6px 12px}
+.fb-reset:hover{border-color:var(--accent);color:var(--accent-d)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 22px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--accent-bg);color:var(--accent-d);
+  border:1px solid #c3dae5;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:600}
+.chip b{font-weight:800}
+.chip .x{cursor:pointer;font-weight:800;opacity:.7}.chip .x:hover{opacity:1}
+
+/* ---------- Warning banner ---------- */
+.warn{margin:12px 22px 0;display:none;align-items:flex-start;gap:10px;background:#fff6e6;border:1px solid #f0d089;
+  border-left:4px solid var(--over);border-radius:9px;padding:11px 14px;font-size:12.5px;color:#8a6411}
+.warn.show{display:flex}
+.warn .ic{font-size:16px;line-height:1}
+.warn b{color:#6f4f0a}
+
+/* ---------- Section tabs ---------- */
+.tabs{position:sticky;top:43px;z-index:54;display:flex;gap:2px;overflow-x:auto;background:var(--surface);
+  border-bottom:1px solid var(--line);padding:0 14px}
+.tabs button{border:none;background:transparent;color:var(--ink-2);font-size:13px;font-weight:600;
+  padding:13px 15px;border-bottom:2.5px solid transparent;white-space:nowrap}
+.tabs button:hover{color:var(--ink)}
+.tabs button.on{color:var(--accent-d);border-bottom-color:var(--accent)}
+.tabs button .n{display:inline-block;min-width:18px;font-size:10px;color:var(--muted);font-weight:700}
+
+/* ---------- Layout ---------- */
+.wrap{max-width:1500px;margin:0 auto;padding:20px 22px 40px}
+.view{display:none}.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:6px 0 14px}
+.sec-head h2{font-size:18px}
+.sec-head p{margin:3px 0 0;font-size:12.5px;color:var(--muted);max-width:760px}
+.sec-head .lede{font-size:12.5px;color:var(--ink-2)}
+.subsec{font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--ink);margin:22px 0 11px;
+  display:flex;align-items:center;gap:9px}
+.subsec .bar{width:4px;height:15px;background:var(--accent);border-radius:2px}
+.subsec small{font-weight:600;color:var(--muted);font-size:11px}
+
+.grid{display:grid;gap:14px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}
+.panel--pad{padding:16px 18px}
+.panel__h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.panel__h h3{font-size:13.5px}
+.panel__h .sub{font-size:11px;color:var(--muted);font-weight:600}
+
+/* ---------- KPI cards ---------- */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:13px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:15px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--accent)}
+.kpi.k-crit::before{background:var(--crit)} .kpi.k-over::before{background:var(--over)}
+.kpi.k-bal::before{background:var(--bal)} .kpi.k-xfer::before{background:var(--xfer)}
+.kpi.k-dead::before{background:var(--dead)} .kpi.k-short::before{background:var(--short)}
+.kpi__l{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.kpi__v{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.kpi__s{font-size:11.5px;color:var(--ink-2)}
+.kpi__s.pos{color:var(--accent-d)} .kpi__s.neg{color:var(--crit)}
+
+/* ---------- Lists / mini rows ---------- */
+.rowlist{display:flex;flex-direction:column}
+.rrow{display:flex;align-items:center;gap:11px;padding:10px 16px;border-top:1px solid var(--line);font-size:12.5px}
+.rrow:first-child{border-top:none}
+.rrow .rank{width:20px;height:20px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line);
+  font-size:11px;font-weight:800;color:var(--ink-2);display:grid;place-items:center;flex:none}
+.rrow .nm{font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rrow .mk{font-size:11px;color:var(--muted)}
+.rrow .vv{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ---------- Badges ---------- */
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.b-crit{background:var(--crit-bg);color:var(--crit);border-color:#f1c9c9}
+.b-short{background:var(--short-bg);color:#c25a1c;border-color:#f3d4b3}
+.b-over{background:var(--over-bg);color:#9c7510;border-color:#eddca0}
+.b-dead{background:var(--dead-bg);color:#56607a;border-color:#d3dae3}
+.b-bal{background:var(--bal-bg);color:var(--bal);border-color:#c2e3c9}
+.b-xfer{background:var(--xfer-bg);color:var(--xfer);border-color:#bcd8f3}
+.b-muted{background:var(--surface-2);color:var(--muted);border-color:var(--line)}
+.b-dot::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block}
+.risk-Low{background:var(--bal-bg);color:var(--bal);border-color:#c2e3c9}
+.risk-Medium{background:var(--over-bg);color:#9c7510;border-color:#eddca0}
+.risk-High{background:var(--crit-bg);color:var(--crit);border-color:#f1c9c9}
+.u-Immediate{background:var(--crit-bg);color:var(--crit);border-color:#f1c9c9}
+.u-This.Week,.u-ThisWeek{background:var(--short-bg);color:#c25a1c}
+.u-Monitor{background:var(--surface-2);color:var(--muted)}
+
+/* confidence meter */
+.conf{display:inline-flex;align-items:center;gap:7px}
+.conf__bar{width:54px;height:6px;border-radius:4px;background:#e7ebf0;overflow:hidden}
+.conf__fill{height:100%;border-radius:4px}
+.conf__n{font-size:11px;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* ---------- Tables ---------- */
+.tablewrap{overflow:auto;max-height:640px;border-radius:0 0 13px 13px}
+table.dt{width:100%;border-collapse:collapse;font-size:12.5px}
+table.dt th{position:sticky;top:0;background:var(--surface-2);z-index:2;text-align:left;font-size:10.5px;
+  font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:9px 11px;
+  border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+table.dt th:hover{color:var(--ink-2)}
+table.dt th .ar{opacity:.45;font-size:9px}
+table.dt td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+table.dt tbody tr:hover{background:var(--surface-2)}
+table.dt td.num{text-align:right;font-variant-numeric:tabular-nums}
+table.dt td.name{white-space:normal;max-width:230px;font-weight:600}
+table.dt .store{font-weight:700}
+table.dt tr.row-crit{box-shadow:inset 3px 0 0 var(--crit)}
+table.dt tr.row-short{box-shadow:inset 3px 0 0 var(--short)}
+table.dt tr.row-over{box-shadow:inset 3px 0 0 var(--over)}
+table.dt tr.row-dead{box-shadow:inset 3px 0 0 var(--dead)}
+.tbl-foot{padding:9px 14px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);background:var(--surface-2);border-radius:0 0 13px 13px}
+.masked{color:var(--muted-2);font-style:italic;letter-spacing:.5px}
+
+/* ---------- Heatmap ---------- */
+.heat{overflow:auto;padding:4px}
+.heat table{border-collapse:separate;border-spacing:3px}
+.heat th{font-size:10.5px;font-weight:700;color:var(--ink-2);padding:4px 7px;text-align:center;white-space:nowrap}
+.heat th.rowlbl{text-align:left;position:sticky;left:0;background:var(--surface);z-index:2;min-width:150px}
+.heat td{width:60px;height:38px;border-radius:6px;text-align:center;font-size:11px;font-weight:700;
+  color:#fff;cursor:pointer;font-variant-numeric:tabular-nums;position:relative}
+.heat td.rowlbl{background:var(--surface);color:var(--ink);font-weight:700;text-align:left;position:sticky;left:0;
+  z-index:1;padding:0 8px;width:auto;box-shadow:1px 0 0 var(--line)}
+.heat td small{display:block;font-size:9px;font-weight:600;opacity:.85}
+.heat-legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--ink-2);padding:8px 16px}
+.heat-legend .sw{width:12px;height:12px;border-radius:3px;display:inline-block;vertical-align:-2px;margin-right:5px}
+
+/* ---------- Opportunity / transfer cards ---------- */
+.opp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:14px}
+.opp{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--xfer);border-radius:12px;
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.opp.lowconf{border-left-color:var(--over);background:linear-gradient(180deg,#fffdf6,#fff)}
+.opp__top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 8px}
+.opp__route{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13px;min-width:0}
+.opp__route .arr{color:var(--xfer);font-size:15px}
+.opp__route .s{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:130px}
+.opp__body{padding:2px 14px 12px;font-size:12.5px}
+.opp__sku{font-weight:700;color:var(--ink)}
+.opp__qty{display:flex;align-items:baseline;gap:6px;margin:8px 0}
+.opp__qty b{font-size:24px;font-weight:800;color:var(--xfer);font-variant-numeric:tabular-nums}
+.opp__meta{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}
+.opp__reason{font-size:12px;color:var(--ink-2);background:var(--surface-2);border-radius:8px;padding:9px 11px;margin-top:4px}
+.opp__benefit{font-size:12px;color:var(--accent-d);margin-top:8px;font-weight:600}
+.opp__foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 14px;border-top:1px solid var(--line);background:var(--surface-2)}
+.evbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:11px;font-weight:700;border-radius:7px;padding:5px 10px}
+.evbtn:hover{border-color:var(--xfer);color:var(--xfer)}
+
+/* evidence/drilldown drawer */
+.drawer-bg{position:fixed;inset:0;background:rgba(18,22,30,.42);z-index:200;display:none}
+.drawer-bg.open{display:block}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(460px,92vw);background:var(--surface);z-index:201;
+  box-shadow:var(--shadow-lg);transform:translateX(100%);transition:transform .26s cubic-bezier(.4,0,.2,1);
+  display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer__h{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+.drawer__h h3{font-size:15px}.drawer__h .sub{font-size:11.5px;color:var(--muted);margin-top:3px}
+.drawer__x{border:none;background:none;font-size:22px;color:var(--muted);line-height:1}
+.drawer__b{padding:16px 20px;overflow:auto}
+.ev-table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+.ev-table td{padding:8px 6px;border-bottom:1px solid var(--line)}
+.ev-table td:first-child{color:var(--ink-2)}
+.ev-table td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.ev-note{font-size:11.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+.kv{display:grid;grid-template-columns:1fr auto;gap:7px 12px;font-size:12.5px}
+.kv .k{color:var(--ink-2)}.kv .v{font-weight:700;text-align:right}
+
+/* ---------- Logic / formula blocks ---------- */
+.formula{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:12.5px;margin-bottom:11px}
+.formula h4{font-size:12.5px;color:var(--accent-d);margin-bottom:6px}
+.formula code{font-family:var(--mono);font-size:11.5px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--ink)}
+.formula .eq{font-family:var(--mono);font-size:12px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:7px;padding:9px 11px;margin-top:6px;overflow-x:auto}
+.rule-list{list-style:none;margin:0;padding:0}
+.rule-list li{position:relative;padding:8px 0 8px 26px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
+.rule-list li:first-child{border-top:none}
+.rule-list li::before{content:"✓";position:absolute;left:4px;top:8px;color:var(--accent);font-weight:800}
+.rule-list li.no::before{content:"✕";color:var(--crit)}
+.classbar{display:flex;height:30px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.classbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:10.5px;font-weight:800;min-width:0;overflow:hidden}
+
+/* quadrant */
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quad .q{border:1px solid var(--line);border-radius:11px;padding:13px 15px;background:var(--surface)}
+.quad .q h4{font-size:12.5px;display:flex;align-items:center;gap:7px}
+.quad .q.qa{border-top:3px solid var(--crit)} .quad .q.qb{border-top:3px solid var(--over)}
+
+/* insight cards */
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:12px}
+.insight{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:14px 16px;box-shadow:var(--shadow);
+  display:flex;gap:12px;align-items:flex-start;border-left:4px solid var(--accent)}
+.insight.k-overstock{border-left-color:var(--over)} .insight.k-category{border-left-color:var(--xfer)}
+.insight.k-market{border-left-color:var(--crit)}
+.insight .ic{font-size:20px;line-height:1.1}
+.insight p{margin:0;font-size:12.5px;color:var(--ink-2)}
+
+/* data-quality */
+.dq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.dq{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.dq__v{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums}
+.dq__l{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+.dq__d{font-size:11.5px;color:var(--ink-2);margin-top:6px;line-height:1.45}
+.dq.ok .dq__v{color:var(--bal)} .dq.warnv .dq__v{color:var(--over)} .dq.bad .dq__v{color:var(--crit)}
+.banner{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--over);
+  border-radius:11px;padding:14px 16px;box-shadow:var(--shadow);margin-bottom:14px}
+.banner .ic{font-size:20px}.banner b{color:var(--ink)}
+
+.empty{padding:38px 20px;text-align:center;color:var(--muted);font-size:13px}
+.legendrow{display:flex;gap:14px;flex-wrap:wrap;font-size:11.5px;color:var(--ink-2);align-items:center}
+.legendrow .sw{width:11px;height:11px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
+
+@media(max-width:760px){
+  .hdr-meta{display:none}.quad{grid-template-columns:1fr}.scope-view{display:none}
+  .wrap{padding:14px}
+}
+
+.credit{text-align:center;color:var(--muted);font-size:12px;padding:18px 24px 26px;border-top:1px solid var(--line);background:var(--surface);margin-top:30px}
+</style>
+</head>
+<body>
+
+<!-- ===================== APP HEADER ===================== -->
+<header class="app-header">
+  <div class="app-header__main">
+    <div class="brand">
+      <div class="brand__txt">
+        <span class="brand__t">Accessory Stock Balancing</span>
+        <span class="brand__s">Command Center</span>
+      </div>
+    </div>
+    <div class="hdr-spacer"></div>
+    <div class="hdr-meta">
+      <div>Data as of <b id="m-asof">—</b></div>
+      <div>Sales window <b id="m-window">—</b> · <span id="m-stores">—</span> stores</div>
+    </div>
+    <div class="hdr-guard" title="No customer, employee or transaction-level data is embedded">
+      <span class="dot"></span><span>Aggregated data only</span>
+    </div>
+  </div>
+  <!-- role / scope -->
+  <div class="scope-strip">
+    <div class="role-tabs" id="role-tabs">
+      <button data-role="Executive" class="on">Executive</button>
+      <button data-role="Market">Market</button>
+      <button data-role="District">District</button>
+      <button data-role="Store">Store</button>
+    </div>
+    <div class="scope-field" id="scope-field">
+      <label id="scope-label">Scope</label>
+      <select id="scope-select"><option value="">All (company-wide)</option></select>
+    </div>
+    <div class="scope-view">
+      <span>Viewing&nbsp;<b id="scope-view">Company-wide</b></span>
+      <span class="badge b-muted b-dot" id="scope-count">—</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== SECTION TABS ===================== -->
+<nav class="tabs" id="tabs">
+  <button data-tab="exec" class="on">Executive Summary</button>
+  <button data-tab="health">Inventory Health</button>
+  <button data-tab="logic">Balancing Logic</button>
+  <button data-tab="opp">Opportunity Engine</button>
+  <button data-tab="order">Ordering &amp; Replenishment</button>
+  <button data-tab="focus">Focus Areas</button>
+  <button data-tab="tables">Tables</button>
+  <button data-tab="dq">Data Quality</button>
+</nav>
+
+<!-- ===================== FILTER BAR ===================== -->
+<div class="filterbar" id="filterbar">
+  <div class="fb-group"><label>Market</label><select id="f-market"><option value="">All</option></select></div>
+  <div class="fb-group"><label>District</label><select id="f-district"><option value="">All</option></select></div>
+  <div class="fb-group"><label>Store</label><select id="f-store"><option value="">All</option></select></div>
+  <div class="fb-group"><label>Category</label><select id="f-cat"><option value="">All</option></select></div>
+  <div class="fb-group"><label>Device</label><select id="f-dev"><option value="">All</option></select></div>
+  <div class="fb-group"><label>Urgency</label><select id="f-urg"><option value="">All</option><option>Immediate</option><option>This Week</option><option>Monitor</option></select></div>
+  <div class="fb-group"><label>Search</label><input type="search" id="f-q" placeholder="SKU or product…"></div>
+  <button class="fb-reset" id="f-reset">Reset filters</button>
+</div>
+<div class="chips" id="chips"></div>
+<div class="warn" id="warn"><span class="ic">⚠️</span><div id="warn-txt"></div></div>
+
+<!-- ===================== VIEWS ===================== -->
+<div class="wrap">
+  <section class="view on" id="v-exec"></section>
+  <section class="view" id="v-health"></section>
+  <section class="view" id="v-logic"></section>
+  <section class="view" id="v-opp"></section>
+  <section class="view" id="v-order"></section>
+  <section class="view" id="v-focus"></section>
+  <section class="view" id="v-tables"></section>
+  <section class="view" id="v-dq"></section>
+</div>
+
+<!-- ===================== DRAWER (drilldown / evidence) ===================== -->
+<div class="drawer-bg" id="drawer-bg"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer__h">
+    <div><h3 id="drawer-title">—</h3><div class="sub" id="drawer-sub"></div></div>
+    <button class="drawer__x" id="drawer-x">×</button>
+  </div>
+  <div class="drawer__b" id="drawer-body"></div>
+</aside>
+
+<footer class="credit">Built by Dylan Krpan in a production retail environment; all data here is synthetic.</footer>
+
+<script id="dash-data" type="application/json">__DASH_DATA__</script>
+<script>
+/* ====================================================================
+   DATA  — injected JSON. To connect live data, regenerate dash_data.json
+   with balancing/transfer_plan.py and rebuild; the structure is stable.
+   ==================================================================== */
+const D = JSON.parse(document.getElementById('dash-data').textContent);
+/* __APP_JS__ */
+</script>
+</body>
+</html>

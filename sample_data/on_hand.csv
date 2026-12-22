@@ -1,0 +1,186 @@
+Site,Item Group,Item Subgroup,Item Code,Item Description,Units,Stock State,Unit Cost,Discontinued
+001: Store 001,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,3,Damaged,6.0,No
+002: Store 002,Accessories,phone cases,SKU-001,Slim Case for Nova N10 - Black,5,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-001,Slim Case for Nova N10 - Black,1,Damaged,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,27,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,1,Damaged,6.0,No
+004: Store 004,Accessories,phone cases,SKU-001,Slim Case for Nova N10 - Black,13,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,1,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,1,Damaged,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,27,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-001,Slim Case for Nova N10 - Black,30,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-001,Slim Case for Nova N10 - Black,5,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-001,Slim Case for Nova N10 - Black,30,Sellable,6.0,No
+001: Store 001,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,5,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-002,Slim Case for Nova N10 - Blue,5,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,12,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-002,Slim Case for Nova N10 - Blue,2,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,5,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,1,Damaged,6.0,No
+006: Store 006,Accessories,phone cases,SKU-002,Slim Case for Nova N10 - Blue,5,Sellable,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,24,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-002,Slim Case for Nova N10 - Blue,2,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-002,Slim Case for Nova N10 - Blue,5,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-002,Slim Case for Nova N10 - Blue,16,Sellable,6.0,No
+001: Store 001,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,14,Sellable,8.0,No
+002: Store 002,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,12,Sellable,8.0,No
+004: Store 004,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,2,Sellable,8.0,No
+005: Store 005,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,3,Sellable,8.0,No
+007: Store 007,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,3,Sellable,8.0,No
+008: Store 008,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,3,Sellable,8.0,No
+009: Store 009,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,3,Sellable,8.0,No
+010: Store 010,Accessories,Rugged Cases,SKU-003,Rugged Case for Nova N10 - Black,3,Sellable,8.0,No
+001: Store 001,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+002: Store 002,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+003: Store 003,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,15,Sellable,3.0,No
+004: Store 004,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+005: Store 005,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+006: Store 006,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+007: Store 007,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,7,Sellable,3.0,No
+008: Store 008,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,22,Sellable,3.0,No
+009: Store 009,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,29,Sellable,3.0,No
+010: Store 010,Accessories,Screen Protector,SKU-004,Tempered Glass for Nova N10,1,Sellable,3.0,No
+002: Store 002,Accessories,phone cases,SKU-005,Slim Case for Orbit X5 - Black,23,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-005,Slim Case for Orbit X5 - Black,5,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-005,Slim Case for Orbit X5 - Black,1,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-005,Slim Case for Orbit X5 - Black,30,Sellable,6.0,No
+006: Store 006,Accessories,phone cases,SKU-005,Slim Case for Orbit X5 - Black,5,Sellable,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-005,Slim Case for Orbit X5 - Black,5,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-005,Slim Case for Orbit X5 - Black,5,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-005,Slim Case for Orbit X5 - Black,5,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-005,Slim Case for Orbit X5 - Black,2,Sellable,6.0,No
+001: Store 001,Accessories,Phone Case,SKU-006,Slim Case for Orbit X5 - Blue,5,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,5,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,2,Damaged,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-006,Slim Case for Orbit X5 - Blue,16,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,2,Sellable,6.0,No
+006: Store 006,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,13,Sellable,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-006,Slim Case for Orbit X5 - Blue,12,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,1,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-006,Slim Case for Orbit X5 - Blue,5,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-006,Slim Case for Orbit X5 - Blue,5,Sellable,6.0,No
+001: Store 001,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,3,Sellable,8.0,No
+002: Store 002,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,3,Sellable,8.0,No
+004: Store 004,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,30,Sellable,8.0,No
+005: Store 005,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,28,Sellable,8.0,No
+006: Store 006,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,1,Sellable,8.0,No
+008: Store 008,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,30,Sellable,8.0,No
+008: Store 008,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,1,Damaged,8.0,No
+009: Store 009,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,3,Sellable,8.0,No
+010: Store 010,Accessories,Rugged Cases,SKU-007,Rugged Case for Orbit X5 - Black,27,Sellable,8.0,No
+001: Store 001,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,2,Sellable,3.0,No
+002: Store 002,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,7,Sellable,3.0,No
+004: Store 004,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,7,Sellable,3.0,No
+005: Store 005,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,24,Sellable,3.0,No
+005: Store 005,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,3,Damaged,3.0,No
+006: Store 006,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,7,Sellable,3.0,No
+007: Store 007,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,7,Sellable,3.0,No
+009: Store 009,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,7,Sellable,3.0,No
+010: Store 010,Accessories,Screen Protector,SKU-008,Tempered Glass for Orbit X5,19,Sellable,3.0,No
+001: Store 001,Accessories,Phone Case,SKU-009,Slim Case for Pulse P3 - Black,1,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-009,Slim Case for Pulse P3 - Black,29,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-009,Slim Case for Pulse P3 - Black,23,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-009,Slim Case for Pulse P3 - Black,5,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-009,Slim Case for Pulse P3 - Black,26,Sellable,6.0,No
+006: Store 006,Accessories,phone cases,SKU-009,Slim Case for Pulse P3 - Black,17,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-009,Slim Case for Pulse P3 - Black,18,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-009,Slim Case for Pulse P3 - Black,5,Sellable,6.0,No
+001: Store 001,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+001: Store 001,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,2,Damaged,6.0,No
+002: Store 002,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,1,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,2,Damaged,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+006: Store 006,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,5,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-010,Slim Case for Pulse P3 - Blue,14,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-010,Slim Case for Pulse P3 - Blue,2,Sellable,6.0,No
+001: Store 001,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,3,Sellable,8.0,No
+002: Store 002,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,1,Sellable,8.0,No
+003: Store 003,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,2,Sellable,8.0,No
+004: Store 004,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,3,Sellable,8.0,No
+005: Store 005,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,1,Sellable,8.0,No
+005: Store 005,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,2,Damaged,8.0,No
+006: Store 006,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,19,Sellable,8.0,No
+007: Store 007,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,16,Sellable,8.0,No
+009: Store 009,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,3,Sellable,8.0,No
+010: Store 010,Accessories,Rugged Cases,SKU-011,Rugged Case for Pulse P3 - Black,3,Sellable,8.0,No
+001: Store 001,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,1,Sellable,3.0,No
+003: Store 003,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,30,Sellable,3.0,No
+004: Store 004,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,7,Sellable,3.0,No
+005: Store 005,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,1,Sellable,3.0,No
+007: Store 007,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,30,Sellable,3.0,No
+008: Store 008,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,7,Sellable,3.0,No
+009: Store 009,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,1,Sellable,3.0,No
+010: Store 010,Accessories,Screen Protector,SKU-012,Tempered Glass for Pulse P3,7,Sellable,3.0,No
+001: Store 001,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+002: Store 002,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+003: Store 003,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+004: Store 004,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+005: Store 005,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,12,Sellable,5.0,No
+006: Store 006,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,20,Sellable,5.0,No
+007: Store 007,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+008: Store 008,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+009: Store 009,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+010: Store 010,Accessories,Watch Band,SKU-013,Band for Nova Watch 2 - Grey,2,Sellable,5.0,No
+002: Store 002,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,6,Sellable,5.5,No
+003: Store 003,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,2,Sellable,5.5,No
+004: Store 004,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,19,Sellable,5.5,No
+006: Store 006,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,6,Sellable,5.5,No
+007: Store 007,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,2,Sellable,5.5,No
+008: Store 008,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,6,Sellable,5.5,No
+009: Store 009,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,15,Sellable,5.5,No
+010: Store 010,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,2,Sellable,5.5,No
+010: Store 010,Accessories,Wall Charger,SKU-014,USB-C Wall Charger 20W,2,Damaged,5.5,No
+001: Store 001,Accessories,Cable,SKU-015,USB-C Cable 6 ft,6,Sellable,2.5,No
+002: Store 002,Accessories,Cable,SKU-015,USB-C Cable 6 ft,24,Sellable,2.5,No
+003: Store 003,Accessories,Cable,SKU-015,USB-C Cable 6 ft,19,Sellable,2.5,No
+004: Store 004,Accessories,Cable,SKU-015,USB-C Cable 6 ft,6,Sellable,2.5,No
+005: Store 005,Accessories,Cable,SKU-015,USB-C Cable 6 ft,24,Sellable,2.5,No
+006: Store 006,Accessories,Cable,SKU-015,USB-C Cable 6 ft,6,Sellable,2.5,No
+007: Store 007,Accessories,Cable,SKU-015,USB-C Cable 6 ft,2,Sellable,2.5,No
+008: Store 008,Accessories,Cable,SKU-015,USB-C Cable 6 ft,16,Sellable,2.5,No
+010: Store 010,Accessories,Cable,SKU-015,USB-C Cable 6 ft,29,Sellable,2.5,No
+001: Store 001,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+002: Store 002,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+003: Store 003,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+004: Store 004,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+005: Store 005,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+006: Store 006,Accessories,Power Bank,SKU-016,Power Bank 10000,17,Sellable,11.0,No
+007: Store 007,Accessories,Power Bank,SKU-016,Power Bank 10000,14,Sellable,11.0,No
+008: Store 008,Accessories,Power Bank,SKU-016,Power Bank 10000,25,Sellable,11.0,No
+009: Store 009,Accessories,Power Bank,SKU-016,Power Bank 10000,2,Sellable,11.0,No
+010: Store 010,Accessories,Power Bank,SKU-016,Power Bank 10000,3,Sellable,11.0,No
+001: Store 001,Accessories,Earbuds,SKU-017,Wireless Earbuds,3,Sellable,9.0,No
+002: Store 002,Accessories,Earbuds,SKU-017,Wireless Earbuds,3,Sellable,9.0,No
+003: Store 003,Accessories,Earbuds,SKU-017,Wireless Earbuds,3,Sellable,9.0,No
+004: Store 004,Accessories,Earbuds,SKU-017,Wireless Earbuds,15,Sellable,9.0,No
+005: Store 005,Accessories,Earbuds,SKU-017,Wireless Earbuds,18,Sellable,9.0,No
+006: Store 006,Accessories,Earbuds,SKU-017,Wireless Earbuds,3,Damaged,9.0,No
+007: Store 007,Accessories,Earbuds,SKU-017,Wireless Earbuds,26,Sellable,9.0,No
+008: Store 008,Accessories,Earbuds,SKU-017,Wireless Earbuds,17,Sellable,9.0,No
+009: Store 009,Accessories,Earbuds,SKU-017,Wireless Earbuds,1,Sellable,9.0,No
+010: Store 010,Accessories,Earbuds,SKU-017,Wireless Earbuds,3,Sellable,9.0,No
+001: Store 001,Accessories,Phone Case,SKU-018,Slim Case for Pulse P1 - Red,8,Sellable,6.0,No
+002: Store 002,Accessories,phone cases,SKU-018,Slim Case for Pulse P1 - Red,7,Sellable,6.0,No
+003: Store 003,Accessories,Phone Case,SKU-018,Slim Case for Pulse P1 - Red,9,Sellable,6.0,No
+004: Store 004,Accessories,phone cases,SKU-018,Slim Case for Pulse P1 - Red,6,Sellable,6.0,No
+005: Store 005,Accessories,Phone Case,SKU-018,Slim Case for Pulse P1 - Red,7,Sellable,6.0,No
+006: Store 006,Accessories,phone cases,SKU-018,Slim Case for Pulse P1 - Red,8,Sellable,6.0,No
+007: Store 007,Accessories,Phone Case,SKU-018,Slim Case for Pulse P1 - Red,7,Sellable,6.0,No
+008: Store 008,Accessories,phone cases,SKU-018,Slim Case for Pulse P1 - Red,5,Sellable,6.0,No
+009: Store 009,Accessories,Phone Case,SKU-018,Slim Case for Pulse P1 - Red,4,Sellable,6.0,No
+010: Store 010,Accessories,phone cases,SKU-018,Slim Case for Pulse P1 - Red,9,Sellable,6.0,No
+002: Store 002,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,29,Sellable,3.0,Yes
+003: Store 003,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,1,Sellable,3.0,Yes
+003: Store 003,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,3,Damaged,3.0,Yes
+004: Store 004,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,27,Sellable,3.0,Yes
+006: Store 006,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,28,Sellable,3.0,Yes
+006: Store 006,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,2,Damaged,3.0,Yes
+008: Store 008,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,23,Sellable,3.0,Yes
+009: Store 009,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,2,Sellable,3.0,Yes
+010: Store 010,Accessories,Screen Protector,SKU-019,Tempered Glass for Orbit X3,19,Sellable,3.0,Yes
+004: Store 004,Accessories,Cable,SKU-015,USB-C Cable 6 ft,-2,Sellable,2.5,No
+001: Store 001,Phones,Handset,DEV-001,Nova N10,5,Sellable,200.0,No

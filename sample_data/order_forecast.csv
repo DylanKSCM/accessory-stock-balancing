@@ -1,0 +1,181 @@
+Site,District,Fits Model,Item Type,Color,Item Class,Units Sold 30d,Units In Stock,Units On Order,Suggested Order,Vendor Item,Vendor,Unit Cost,Line Cost,Item Description
+001: Store 001,DM-North,Nova N10,Slim Case,Black,Standard,28,0,0,20,V-001,Vendor A,6.0,120.0,Slim Case for Nova N10 - Black
+002: Store 002,DM-North,Nova N10,Slim Case,Black,Standard,18,5,0,8,V-001,Vendor A,6.0,48.0,Slim Case for Nova N10 - Black
+003: Store 003,DM-North,Nova N10,Slim Case,Black,Standard,2,27,0,0,V-001,Vendor A,6.0,0.0,Slim Case for Nova N10 - Black
+004: Store 004,DM-Central,Nova N10,Slim Case,Black,Standard,1,13,0,0,V-001,Vendor A,6.0,0.0,Slim Case for Nova N10 - Black
+005: Store 005,DM-Central,Nova N10,Slim Case,Black,Standard,20,1,2,11,V-001,Vendor A,6.0,66.0,Slim Case for Nova N10 - Black
+006: Store 006,DM-Central,Nova N10,Slim Case,Black,Standard,18,0,0,13,V-001,Vendor A,6.0,78.0,Slim Case for Nova N10 - Black
+007: Store 007,DM-South,Nova N10,Slim Case,Black,Standard,2,27,0,0,V-001,Vendor A,6.0,0.0,Slim Case for Nova N10 - Black
+008: Store 008,DM-South,Nova N10,Slim Case,Black,Standard,1,30,0,0,V-001,Vendor A,6.0,0.0,Slim Case for Nova N10 - Black
+009: Store 009,DM-South,Nova N10,Slim Case,Black,Standard,10,5,0,2,V-001,Vendor A,6.0,12.0,Slim Case for Nova N10 - Black
+010: Store 010,DM-West,Nova N10,Slim Case,Black,Standard,2,30,0,0,V-001,Vendor A,6.0,0.0,Slim Case for Nova N10 - Black
+001: Store 001,DM-North,Nova N10,Slim Case,Blue,Standard,14,5,0,5,V-002,Vendor A,6.0,30.0,Slim Case for Nova N10 - Blue
+002: Store 002,DM-North,Nova N10,Slim Case,Blue,Standard,14,5,0,5,V-002,Vendor A,6.0,30.0,Slim Case for Nova N10 - Blue
+003: Store 003,DM-North,Nova N10,Slim Case,Blue,Standard,3,12,0,0,V-002,Vendor A,6.0,0.0,Slim Case for Nova N10 - Blue
+004: Store 004,DM-Central,Nova N10,Slim Case,Blue,Standard,21,2,2,11,V-002,Vendor A,6.0,66.0,Slim Case for Nova N10 - Blue
+005: Store 005,DM-Central,Nova N10,Slim Case,Blue,Standard,11,5,0,3,V-002,Vendor A,6.0,18.0,Slim Case for Nova N10 - Blue
+006: Store 006,DM-Central,Nova N10,Slim Case,Blue,Standard,11,5,0,3,V-002,Vendor A,6.0,18.0,Slim Case for Nova N10 - Blue
+007: Store 007,DM-South,Nova N10,Slim Case,Blue,Standard,0,24,0,0,V-002,Vendor A,6.0,0.0,Slim Case for Nova N10 - Blue
+008: Store 008,DM-South,Nova N10,Slim Case,Blue,Standard,19,2,0,12,V-002,Vendor A,6.0,72.0,Slim Case for Nova N10 - Blue
+009: Store 009,DM-South,Nova N10,Slim Case,Blue,Standard,10,5,0,2,V-002,Vendor A,6.0,12.0,Slim Case for Nova N10 - Blue
+010: Store 010,DM-West,Nova N10,Slim Case,Blue,Standard,4,16,0,0,V-002,Vendor A,6.0,0.0,Slim Case for Nova N10 - Blue
+001: Store 001,DM-North,Nova N10,Rugged Case,Black,Standard,0,14,0,0,V-003,Vendor A,8.0,0.0,Rugged Case for Nova N10 - Black
+002: Store 002,DM-North,Nova N10,Rugged Case,Black,Standard,2,12,0,0,V-003,Vendor A,8.0,0.0,Rugged Case for Nova N10 - Black
+003: Store 003,DM-North,Nova N10,Rugged Case,Black,Standard,19,0,0,14,V-003,Vendor A,8.0,112.0,Rugged Case for Nova N10 - Black
+004: Store 004,DM-Central,Nova N10,Rugged Case,Black,Standard,17,2,0,10,V-003,Vendor A,8.0,80.0,Rugged Case for Nova N10 - Black
+005: Store 005,DM-Central,Nova N10,Rugged Case,Black,Standard,1,3,0,0,V-003,Vendor A,8.0,0.0,Rugged Case for Nova N10 - Black
+006: Store 006,DM-Central,Nova N10,Rugged Case,Black,Standard,11,0,0,8,V-003,Vendor A,8.0,64.0,Rugged Case for Nova N10 - Black
+007: Store 007,DM-South,Nova N10,Rugged Case,Black,Standard,9,3,0,4,V-003,Vendor A,8.0,32.0,Rugged Case for Nova N10 - Black
+008: Store 008,DM-South,Nova N10,Rugged Case,Black,Standard,10,3,0,4,V-003,Vendor A,8.0,32.0,Rugged Case for Nova N10 - Black
+009: Store 009,DM-South,Nova N10,Rugged Case,Black,Standard,6,3,0,2,V-003,Vendor A,8.0,16.0,Rugged Case for Nova N10 - Black
+010: Store 010,DM-West,Nova N10,Rugged Case,Black,Standard,6,3,0,2,V-003,Vendor A,8.0,16.0,Rugged Case for Nova N10 - Black
+001: Store 001,DM-North,Nova N10,Glass,,Standard,14,7,0,3,V-004,Vendor B,3.0,9.0,Tempered Glass for Nova N10
+002: Store 002,DM-North,Nova N10,Glass,,Standard,24,7,0,10,V-004,Vendor B,3.0,30.0,Tempered Glass for Nova N10
+003: Store 003,DM-North,Nova N10,Glass,,Standard,3,15,0,0,V-004,Vendor B,3.0,0.0,Tempered Glass for Nova N10
+004: Store 004,DM-Central,Nova N10,Glass,,Standard,9,7,0,0,V-004,Vendor B,3.0,0.0,Tempered Glass for Nova N10
+005: Store 005,DM-Central,Nova N10,Glass,,Standard,11,7,0,1,V-004,Vendor B,3.0,3.0,Tempered Glass for Nova N10
+006: Store 006,DM-Central,Nova N10,Glass,,Standard,16,7,0,5,V-004,Vendor B,3.0,15.0,Tempered Glass for Nova N10
+007: Store 007,DM-South,Nova N10,Glass,,Standard,16,7,0,5,V-004,Vendor B,3.0,15.0,Tempered Glass for Nova N10
+008: Store 008,DM-South,Nova N10,Glass,,Standard,3,22,0,0,V-004,Vendor B,3.0,0.0,Tempered Glass for Nova N10
+009: Store 009,DM-South,Nova N10,Glass,,Standard,1,29,0,0,V-004,Vendor B,3.0,0.0,Tempered Glass for Nova N10
+010: Store 010,DM-West,Nova N10,Glass,,Standard,29,1,0,20,V-004,Vendor B,3.0,60.0,Tempered Glass for Nova N10
+001: Store 001,DM-North,Orbit X5,Slim Case,Black,Standard,20,0,2,12,V-005,Vendor A,6.0,72.0,Slim Case for Orbit X5 - Black
+002: Store 002,DM-North,Orbit X5,Slim Case,Black,Standard,0,23,0,0,V-005,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Black
+003: Store 003,DM-North,Orbit X5,Slim Case,Black,Standard,12,5,0,4,V-005,Vendor A,6.0,24.0,Slim Case for Orbit X5 - Black
+004: Store 004,DM-Central,Orbit X5,Slim Case,Black,Standard,21,1,0,14,V-005,Vendor A,6.0,84.0,Slim Case for Orbit X5 - Black
+005: Store 005,DM-Central,Orbit X5,Slim Case,Black,Standard,0,30,0,0,V-005,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Black
+006: Store 006,DM-Central,Orbit X5,Slim Case,Black,Standard,10,5,0,2,V-005,Vendor A,6.0,12.0,Slim Case for Orbit X5 - Black
+007: Store 007,DM-South,Orbit X5,Slim Case,Black,Standard,12,5,0,4,V-005,Vendor A,6.0,24.0,Slim Case for Orbit X5 - Black
+008: Store 008,DM-South,Orbit X5,Slim Case,Black,Standard,12,5,0,4,V-005,Vendor A,6.0,24.0,Slim Case for Orbit X5 - Black
+009: Store 009,DM-South,Orbit X5,Slim Case,Black,Standard,5,5,0,0,V-005,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Black
+010: Store 010,DM-West,Orbit X5,Slim Case,Black,Standard,14,2,0,8,V-005,Vendor A,6.0,48.0,Slim Case for Orbit X5 - Black
+001: Store 001,DM-North,Orbit X5,Slim Case,Blue,Standard,13,5,0,5,V-006,Vendor A,6.0,30.0,Slim Case for Orbit X5 - Blue
+002: Store 002,DM-North,Orbit X5,Slim Case,Blue,Standard,8,5,0,1,V-006,Vendor A,6.0,6.0,Slim Case for Orbit X5 - Blue
+003: Store 003,DM-North,Orbit X5,Slim Case,Blue,Standard,0,16,0,0,V-006,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Blue
+004: Store 004,DM-Central,Orbit X5,Slim Case,Blue,Standard,19,2,0,12,V-006,Vendor A,6.0,72.0,Slim Case for Orbit X5 - Blue
+005: Store 005,DM-Central,Orbit X5,Slim Case,Blue,Standard,22,0,0,16,V-006,Vendor A,6.0,96.0,Slim Case for Orbit X5 - Blue
+006: Store 006,DM-Central,Orbit X5,Slim Case,Blue,Standard,0,13,0,0,V-006,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Blue
+007: Store 007,DM-South,Orbit X5,Slim Case,Blue,Standard,0,12,0,0,V-006,Vendor A,6.0,0.0,Slim Case for Orbit X5 - Blue
+008: Store 008,DM-South,Orbit X5,Slim Case,Blue,Standard,22,1,0,15,V-006,Vendor A,6.0,90.0,Slim Case for Orbit X5 - Blue
+009: Store 009,DM-South,Orbit X5,Slim Case,Blue,Standard,10,5,0,2,V-006,Vendor A,6.0,12.0,Slim Case for Orbit X5 - Blue
+010: Store 010,DM-West,Orbit X5,Slim Case,Blue,Standard,12,5,0,4,V-006,Vendor A,6.0,24.0,Slim Case for Orbit X5 - Blue
+001: Store 001,DM-North,Orbit X5,Rugged Case,Black,Standard,4,3,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+002: Store 002,DM-North,Orbit X5,Rugged Case,Black,Standard,6,3,0,2,V-007,Vendor A,8.0,16.0,Rugged Case for Orbit X5 - Black
+003: Store 003,DM-North,Orbit X5,Rugged Case,Black,Standard,16,0,2,10,V-007,Vendor A,8.0,80.0,Rugged Case for Orbit X5 - Black
+004: Store 004,DM-Central,Orbit X5,Rugged Case,Black,Standard,0,30,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+005: Store 005,DM-Central,Orbit X5,Rugged Case,Black,Standard,0,28,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+006: Store 006,DM-Central,Orbit X5,Rugged Case,Black,Standard,9,1,0,6,V-007,Vendor A,8.0,48.0,Rugged Case for Orbit X5 - Black
+007: Store 007,DM-South,Orbit X5,Rugged Case,Black,Standard,15,0,0,11,V-007,Vendor A,8.0,88.0,Rugged Case for Orbit X5 - Black
+008: Store 008,DM-South,Orbit X5,Rugged Case,Black,Standard,1,30,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+009: Store 009,DM-South,Orbit X5,Rugged Case,Black,Standard,3,3,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+010: Store 010,DM-West,Orbit X5,Rugged Case,Black,Standard,2,27,0,0,V-007,Vendor A,8.0,0.0,Rugged Case for Orbit X5 - Black
+001: Store 001,DM-North,Orbit X5,Glass,,Standard,16,2,0,10,V-008,Vendor B,3.0,30.0,Tempered Glass for Orbit X5
+002: Store 002,DM-North,Orbit X5,Glass,,Standard,19,7,0,7,V-008,Vendor B,3.0,21.0,Tempered Glass for Orbit X5
+003: Store 003,DM-North,Orbit X5,Glass,,Standard,28,0,0,20,V-008,Vendor B,3.0,60.0,Tempered Glass for Orbit X5
+004: Store 004,DM-Central,Orbit X5,Glass,,Standard,14,7,0,3,V-008,Vendor B,3.0,9.0,Tempered Glass for Orbit X5
+005: Store 005,DM-Central,Orbit X5,Glass,,Standard,0,24,0,0,V-008,Vendor B,3.0,0.0,Tempered Glass for Orbit X5
+006: Store 006,DM-Central,Orbit X5,Glass,,Standard,15,7,0,4,V-008,Vendor B,3.0,12.0,Tempered Glass for Orbit X5
+007: Store 007,DM-South,Orbit X5,Glass,,Standard,9,7,0,0,V-008,Vendor B,3.0,0.0,Tempered Glass for Orbit X5
+008: Store 008,DM-South,Orbit X5,Glass,,Standard,29,0,2,19,V-008,Vendor B,3.0,57.0,Tempered Glass for Orbit X5
+009: Store 009,DM-South,Orbit X5,Glass,,Standard,14,7,0,3,V-008,Vendor B,3.0,9.0,Tempered Glass for Orbit X5
+010: Store 010,DM-West,Orbit X5,Glass,,Standard,4,19,0,0,V-008,Vendor B,3.0,0.0,Tempered Glass for Orbit X5
+001: Store 001,DM-North,Pulse P3,Slim Case,Black,Standard,19,1,2,11,V-009,Vendor A,6.0,66.0,Slim Case for Pulse P3 - Black
+002: Store 002,DM-North,Pulse P3,Slim Case,Black,Standard,1,29,0,0,V-009,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Black
+003: Store 003,DM-North,Pulse P3,Slim Case,Black,Standard,2,23,0,0,V-009,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Black
+004: Store 004,DM-Central,Pulse P3,Slim Case,Black,Standard,11,5,0,3,V-009,Vendor A,6.0,18.0,Slim Case for Pulse P3 - Black
+005: Store 005,DM-Central,Pulse P3,Slim Case,Black,Standard,3,26,0,0,V-009,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Black
+006: Store 006,DM-Central,Pulse P3,Slim Case,Black,Standard,2,17,0,0,V-009,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Black
+007: Store 007,DM-South,Pulse P3,Slim Case,Black,Standard,20,0,0,14,V-009,Vendor A,6.0,84.0,Slim Case for Pulse P3 - Black
+008: Store 008,DM-South,Pulse P3,Slim Case,Black,Standard,19,0,0,14,V-009,Vendor A,6.0,84.0,Slim Case for Pulse P3 - Black
+009: Store 009,DM-South,Pulse P3,Slim Case,Black,Standard,2,18,0,0,V-009,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Black
+010: Store 010,DM-West,Pulse P3,Slim Case,Black,Standard,8,5,0,1,V-009,Vendor A,6.0,6.0,Slim Case for Pulse P3 - Black
+001: Store 001,DM-North,Pulse P3,Slim Case,Blue,Standard,16,5,0,7,V-010,Vendor A,6.0,42.0,Slim Case for Pulse P3 - Blue
+002: Store 002,DM-North,Pulse P3,Slim Case,Blue,Standard,10,5,0,2,V-010,Vendor A,6.0,12.0,Slim Case for Pulse P3 - Blue
+003: Store 003,DM-North,Pulse P3,Slim Case,Blue,Standard,21,1,0,14,V-010,Vendor A,6.0,84.0,Slim Case for Pulse P3 - Blue
+004: Store 004,DM-Central,Pulse P3,Slim Case,Blue,Standard,11,5,0,3,V-010,Vendor A,6.0,18.0,Slim Case for Pulse P3 - Blue
+005: Store 005,DM-Central,Pulse P3,Slim Case,Blue,Standard,11,5,0,3,V-010,Vendor A,6.0,18.0,Slim Case for Pulse P3 - Blue
+006: Store 006,DM-Central,Pulse P3,Slim Case,Blue,Standard,12,5,0,4,V-010,Vendor A,6.0,24.0,Slim Case for Pulse P3 - Blue
+007: Store 007,DM-South,Pulse P3,Slim Case,Blue,Standard,12,5,0,4,V-010,Vendor A,6.0,24.0,Slim Case for Pulse P3 - Blue
+008: Store 008,DM-South,Pulse P3,Slim Case,Blue,Standard,10,5,0,2,V-010,Vendor A,6.0,12.0,Slim Case for Pulse P3 - Blue
+009: Store 009,DM-South,Pulse P3,Slim Case,Blue,Standard,2,14,0,0,V-010,Vendor A,6.0,0.0,Slim Case for Pulse P3 - Blue
+010: Store 010,DM-West,Pulse P3,Slim Case,Blue,Standard,21,2,0,13,V-010,Vendor A,6.0,78.0,Slim Case for Pulse P3 - Blue
+001: Store 001,DM-North,Pulse P3,Rugged Case,Black,Standard,11,3,0,5,V-011,Vendor A,8.0,40.0,Rugged Case for Pulse P3 - Black
+002: Store 002,DM-North,Pulse P3,Rugged Case,Black,Standard,12,1,0,8,V-011,Vendor A,8.0,64.0,Rugged Case for Pulse P3 - Black
+003: Store 003,DM-North,Pulse P3,Rugged Case,Black,Standard,10,2,2,3,V-011,Vendor A,8.0,24.0,Rugged Case for Pulse P3 - Black
+004: Store 004,DM-Central,Pulse P3,Rugged Case,Black,Standard,3,3,0,0,V-011,Vendor A,8.0,0.0,Rugged Case for Pulse P3 - Black
+005: Store 005,DM-Central,Pulse P3,Rugged Case,Black,Standard,13,1,0,9,V-011,Vendor A,8.0,72.0,Rugged Case for Pulse P3 - Black
+006: Store 006,DM-Central,Pulse P3,Rugged Case,Black,Standard,2,19,0,0,V-011,Vendor A,8.0,0.0,Rugged Case for Pulse P3 - Black
+007: Store 007,DM-South,Pulse P3,Rugged Case,Black,Standard,0,16,0,0,V-011,Vendor A,8.0,0.0,Rugged Case for Pulse P3 - Black
+008: Store 008,DM-South,Pulse P3,Rugged Case,Black,Standard,20,0,0,14,V-011,Vendor A,8.0,112.0,Rugged Case for Pulse P3 - Black
+009: Store 009,DM-South,Pulse P3,Rugged Case,Black,Standard,8,3,0,3,V-011,Vendor A,8.0,24.0,Rugged Case for Pulse P3 - Black
+010: Store 010,DM-West,Pulse P3,Rugged Case,Black,Standard,6,3,0,2,V-011,Vendor A,8.0,16.0,Rugged Case for Pulse P3 - Black
+001: Store 001,DM-North,Pulse P3,Glass,,Standard,22,1,2,13,V-012,Vendor B,3.0,39.0,Tempered Glass for Pulse P3
+002: Store 002,DM-North,Pulse P3,Glass,,Standard,24,0,0,17,V-012,Vendor B,3.0,51.0,Tempered Glass for Pulse P3
+003: Store 003,DM-North,Pulse P3,Glass,,Standard,1,30,0,0,V-012,Vendor B,3.0,0.0,Tempered Glass for Pulse P3
+004: Store 004,DM-Central,Pulse P3,Glass,,Standard,18,7,0,6,V-012,Vendor B,3.0,18.0,Tempered Glass for Pulse P3
+005: Store 005,DM-Central,Pulse P3,Glass,,Standard,28,1,0,19,V-012,Vendor B,3.0,57.0,Tempered Glass for Pulse P3
+006: Store 006,DM-Central,Pulse P3,Glass,,Standard,32,0,0,23,V-012,Vendor B,3.0,69.0,Tempered Glass for Pulse P3
+007: Store 007,DM-South,Pulse P3,Glass,,Standard,0,30,0,0,V-012,Vendor B,3.0,0.0,Tempered Glass for Pulse P3
+008: Store 008,DM-South,Pulse P3,Glass,,Standard,11,7,0,1,V-012,Vendor B,3.0,3.0,Tempered Glass for Pulse P3
+009: Store 009,DM-South,Pulse P3,Glass,,Standard,27,1,0,18,V-012,Vendor B,3.0,54.0,Tempered Glass for Pulse P3
+010: Store 010,DM-West,Pulse P3,Glass,,Standard,19,7,0,7,V-012,Vendor B,3.0,21.0,Tempered Glass for Pulse P3
+001: Store 001,DM-North,Nova Watch 2,Watch Band,Grey,Wearable,8,2,0,4,V-013,Vendor B,5.0,20.0,Band for Nova Watch 2 - Grey
+002: Store 002,DM-North,Nova Watch 2,Watch Band,Grey,Wearable,9,2,0,5,V-013,Vendor B,5.0,25.0,Band for Nova Watch 2 - Grey
+003: Store 003,DM-North,Nova Watch 2,Watch Band,Grey,Wearable,6,2,0,3,V-013,Vendor B,5.0,15.0,Band for Nova Watch 2 - Grey
+004: Store 004,DM-Central,Nova Watch 2,Watch Band,Grey,Wearable,4,2,0,1,V-013,Vendor B,5.0,5.0,Band for Nova Watch 2 - Grey
+005: Store 005,DM-Central,Nova Watch 2,Watch Band,Grey,Wearable,0,12,0,0,V-013,Vendor B,5.0,0.0,Band for Nova Watch 2 - Grey
+006: Store 006,DM-Central,Nova Watch 2,Watch Band,Grey,Wearable,0,20,0,0,V-013,Vendor B,5.0,0.0,Band for Nova Watch 2 - Grey
+007: Store 007,DM-South,Nova Watch 2,Watch Band,Grey,Wearable,5,2,0,2,V-013,Vendor B,5.0,10.0,Band for Nova Watch 2 - Grey
+008: Store 008,DM-South,Nova Watch 2,Watch Band,Grey,Wearable,8,2,0,4,V-013,Vendor B,5.0,20.0,Band for Nova Watch 2 - Grey
+009: Store 009,DM-South,Nova Watch 2,Watch Band,Grey,Wearable,6,2,0,3,V-013,Vendor B,5.0,15.0,Band for Nova Watch 2 - Grey
+010: Store 010,DM-West,Nova Watch 2,Watch Band,Grey,Wearable,4,2,0,1,V-013,Vendor B,5.0,5.0,Band for Nova Watch 2 - Grey
+001: Store 001,DM-North,,Wall Charger,,Standard,24,0,0,17,V-014,Vendor C,5.5,93.5,USB-C Wall Charger 20W
+002: Store 002,DM-North,,Wall Charger,,Standard,15,6,0,5,V-014,Vendor C,5.5,27.5,USB-C Wall Charger 20W
+003: Store 003,DM-North,,Wall Charger,,Standard,29,2,0,19,V-014,Vendor C,5.5,104.5,USB-C Wall Charger 20W
+004: Store 004,DM-Central,,Wall Charger,,Standard,2,19,0,0,V-014,Vendor C,5.5,0.0,USB-C Wall Charger 20W
+005: Store 005,DM-Central,,Wall Charger,,Standard,26,0,0,19,V-014,Vendor C,5.5,104.5,USB-C Wall Charger 20W
+006: Store 006,DM-Central,,Wall Charger,,Standard,16,6,0,6,V-014,Vendor C,5.5,33.0,USB-C Wall Charger 20W
+007: Store 007,DM-South,,Wall Charger,,Standard,21,2,0,13,V-014,Vendor C,5.5,71.5,USB-C Wall Charger 20W
+008: Store 008,DM-South,,Wall Charger,,Standard,9,6,0,1,V-014,Vendor C,5.5,5.5,USB-C Wall Charger 20W
+009: Store 009,DM-South,,Wall Charger,,Standard,0,15,0,0,V-014,Vendor C,5.5,0.0,USB-C Wall Charger 20W
+010: Store 010,DM-West,,Wall Charger,,Standard,21,2,0,13,V-014,Vendor C,5.5,71.5,USB-C Wall Charger 20W
+001: Store 001,DM-North,,USB Cable,,Standard,12,6,0,3,V-015,Vendor C,2.5,7.5,USB-C Cable 6 ft
+002: Store 002,DM-North,,USB Cable,,Standard,1,24,0,0,V-015,Vendor C,2.5,0.0,USB-C Cable 6 ft
+003: Store 003,DM-North,,USB Cable,,Standard,0,19,0,0,V-015,Vendor C,2.5,0.0,USB-C Cable 6 ft
+004: Store 004,DM-Central,,USB Cable,,Standard,13,6,0,4,V-015,Vendor C,2.5,10.0,USB-C Cable 6 ft
+005: Store 005,DM-Central,,USB Cable,,Standard,0,24,0,0,V-015,Vendor C,2.5,0.0,USB-C Cable 6 ft
+006: Store 006,DM-Central,,USB Cable,,Standard,10,6,0,1,V-015,Vendor C,2.5,2.5,USB-C Cable 6 ft
+007: Store 007,DM-South,,USB Cable,,Standard,30,2,0,19,V-015,Vendor C,2.5,47.5,USB-C Cable 6 ft
+008: Store 008,DM-South,,USB Cable,,Standard,0,16,0,0,V-015,Vendor C,2.5,0.0,USB-C Cable 6 ft
+009: Store 009,DM-South,,USB Cable,,Standard,22,0,0,16,V-015,Vendor C,2.5,40.0,USB-C Cable 6 ft
+010: Store 010,DM-West,,USB Cable,,Standard,1,29,0,0,V-015,Vendor C,2.5,0.0,USB-C Cable 6 ft
+001: Store 001,DM-North,,Power Bank,,Standard,5,3,0,1,V-016,Vendor C,11.0,11.0,Power Bank 10000
+002: Store 002,DM-North,,Power Bank,,Standard,12,3,0,6,V-016,Vendor C,11.0,66.0,Power Bank 10000
+003: Store 003,DM-North,,Power Bank,,Standard,5,3,0,1,V-016,Vendor C,11.0,11.0,Power Bank 10000
+004: Store 004,DM-Central,,Power Bank,,Standard,6,3,0,2,V-016,Vendor C,11.0,22.0,Power Bank 10000
+005: Store 005,DM-Central,,Power Bank,,Standard,4,3,0,0,V-016,Vendor C,11.0,0.0,Power Bank 10000
+006: Store 006,DM-Central,,Power Bank,,Standard,0,17,0,0,V-016,Vendor C,11.0,0.0,Power Bank 10000
+007: Store 007,DM-South,,Power Bank,,Standard,0,14,0,0,V-016,Vendor C,11.0,0.0,Power Bank 10000
+008: Store 008,DM-South,,Power Bank,,Standard,0,25,0,0,V-016,Vendor C,11.0,0.0,Power Bank 10000
+009: Store 009,DM-South,,Power Bank,,Standard,14,2,2,6,V-016,Vendor C,11.0,66.0,Power Bank 10000
+010: Store 010,DM-West,,Power Bank,,Standard,3,3,0,0,V-016,Vendor C,11.0,0.0,Power Bank 10000
+001: Store 001,DM-North,,Earbuds,,Standard,5,3,0,1,V-017,Vendor B,9.0,9.0,Wireless Earbuds
+002: Store 002,DM-North,,Earbuds,,Standard,9,3,0,4,V-017,Vendor B,9.0,36.0,Wireless Earbuds
+003: Store 003,DM-North,,Earbuds,,Standard,6,3,0,2,V-017,Vendor B,9.0,18.0,Wireless Earbuds
+004: Store 004,DM-Central,,Earbuds,,Standard,0,15,0,0,V-017,Vendor B,9.0,0.0,Wireless Earbuds
+005: Store 005,DM-Central,,Earbuds,,Standard,0,18,0,0,V-017,Vendor B,9.0,0.0,Wireless Earbuds
+006: Store 006,DM-Central,,Earbuds,,Standard,14,0,0,10,V-017,Vendor B,9.0,90.0,Wireless Earbuds
+007: Store 007,DM-South,,Earbuds,,Standard,0,26,0,0,V-017,Vendor B,9.0,0.0,Wireless Earbuds
+008: Store 008,DM-South,,Earbuds,,Standard,0,17,0,0,V-017,Vendor B,9.0,0.0,Wireless Earbuds
+009: Store 009,DM-South,,Earbuds,,Standard,14,1,0,9,V-017,Vendor B,9.0,81.0,Wireless Earbuds
+010: Store 010,DM-West,,Earbuds,,Standard,9,3,0,4,V-017,Vendor B,9.0,36.0,Wireless Earbuds
+001: Store 001,DM-North,Pulse P1,Slim Case,Red,Standard,0,8,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+002: Store 002,DM-North,Pulse P1,Slim Case,Red,Standard,0,7,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+003: Store 003,DM-North,Pulse P1,Slim Case,Red,Standard,0,9,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+004: Store 004,DM-Central,Pulse P1,Slim Case,Red,Standard,0,6,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+005: Store 005,DM-Central,Pulse P1,Slim Case,Red,Standard,0,7,2,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+006: Store 006,DM-Central,Pulse P1,Slim Case,Red,Standard,0,8,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+007: Store 007,DM-South,Pulse P1,Slim Case,Red,Standard,0,7,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+008: Store 008,DM-South,Pulse P1,Slim Case,Red,Standard,0,5,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+009: Store 009,DM-South,Pulse P1,Slim Case,Red,Standard,0,4,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
+010: Store 010,DM-West,Pulse P1,Slim Case,Red,Standard,0,9,0,0,V-018,Vendor A,6.0,0.0,Slim Case for Pulse P1 - Red
