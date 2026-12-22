@@ -778,7 +778,7 @@ data_quality = dict(
 # ============================================================================
 out = dict(
     meta=dict(
-        title="Accessory Stock Balancing Command Center",
+        title="Accessory Stock Balancing",
         dataDate=AS_OF.strftime("%B %d, %Y"),
         generatedDate=str(AS_OF),
         sales_window=f"{dmin} to {dmax}",
