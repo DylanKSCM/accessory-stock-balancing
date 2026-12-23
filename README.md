@@ -2,6 +2,8 @@
 
 **Finds the stores holding too much of an accessory and the stores about to run out, then proposes the transfers between them, with quantities, before anything new is bought.**
 
+**[Try the live demo](https://dylankscm.github.io/accessory-stock-balancing/docs/live-demo/)** (made-up data, nothing to install)
+
 ---
 
 ## The problem
@@ -103,6 +105,8 @@ ordering/transfer_before_order.py     order forecast vs. internal surplus
 dashboard/                            template.html, app.js and the build step
 config/                               balancing_config.json (example values) and its loader
 demo/run_demo.py                      end-to-end run on synthetic data, with checks
+demo/build_live_demo.py               refreshes the online demo page
+docs/live-demo/                       the online demo page
 sample_data/                          synthetic CSVs and their generator
 docs/screenshots/                     images used above
 ```
